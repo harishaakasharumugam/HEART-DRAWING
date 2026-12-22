@@ -7,6 +7,7 @@ To draw a heart visually and dynamically
 |  |
 | ------- |
 | [0072-edit-distance](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0072-edit-distance) |
+| [0076-minimum-window-substring](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0076-minimum-window-substring) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -21,6 +22,7 @@ To draw a heart visually and dynamically
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0076-minimum-window-substring) |
 ## Matrix
 |  |
 | ------- |
@@ -46,4 +48,8 @@ To draw a heart visually and dynamically
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0075-sort-colors) |
+## Sliding Window
+|  |
+| ------- |
+| [0076-minimum-window-substring](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0076-minimum-window-substring) |
 <!---LeetCode Topics End-->
