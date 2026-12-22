@@ -21,6 +21,7 @@ To draw a heart visually and dynamically
 | [0075-sort-colors](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0079-word-search) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -40,6 +41,7 @@ To draw a heart visually and dynamically
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0075-sort-colors) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 ## Sorting
 |  |
 | ------- |
