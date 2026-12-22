@@ -16,6 +16,7 @@ To draw a heart visually and dynamically
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0075-sort-colors) |
 ## Hash Table
 |  |
 | ------- |
@@ -29,4 +30,20 @@ To draw a heart visually and dynamically
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0074-search-a-2d-matrix) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0075-sort-colors) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
