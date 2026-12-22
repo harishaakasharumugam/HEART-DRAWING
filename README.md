@@ -15,6 +15,7 @@ To draw a heart visually and dynamically
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0073-set-matrix-zeroes) |
+| [0074-search-a-2d-matrix](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0074-search-a-2d-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -23,4 +24,9 @@ To draw a heart visually and dynamically
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0073-set-matrix-zeroes) |
+| [0074-search-a-2d-matrix](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0074-search-a-2d-matrix) |
+## Binary Search
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
