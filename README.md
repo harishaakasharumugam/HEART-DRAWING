@@ -79,4 +79,5 @@ To draw a heart visually and dynamically
 |  |
 | ------- |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/harishaakasharumugam/HEART-DRAWING/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
